@@ -1,0 +1,7 @@
+{
+  "customer": "Remote Client",
+  "total": 60,
+  "items": [
+    { "name": "Remote item", "price": 30, "quantity": 2 }
+  ]
+}

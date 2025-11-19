@@ -1,0 +1,7 @@
+{
+  "id": "999",
+  "customer": "Local Fake API",
+  "items": [
+    { "name": "item1", "price": 10, "quantity": 2 }
+  ]
+}
